@@ -1,0 +1,6 @@
+public enum OrderStatus {
+    SUCCESS,
+    FAILED_OUT_OF_STOCK,
+    FAILED_INSUFFICIENT_BALANCE,
+    FAILED_INVALID_ACCOUNT
+}
